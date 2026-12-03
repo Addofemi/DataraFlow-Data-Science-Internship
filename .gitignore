@@ -1,1 +1,4 @@
 dflow/ 
+
+.env
+__pycache__/
